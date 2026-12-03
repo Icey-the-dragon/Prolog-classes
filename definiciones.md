@@ -16,6 +16,7 @@ Cabeza = 1 término
 Cuerpo = 1 o más términos
 cumple esta sintaxis: "miembro(A,B,C,...) :- miembro2(A,_,C,D,...),..."
                         Cabeza               Cuerpo
+El valor de la cabeza depende del cuerpo
 
 ## Arbol
 Represéntación en arbol de la pila / stack
@@ -45,6 +46,12 @@ Forma abreviada de escribir un término, pred(_,_,_), pred/3.
 
 ## Pregunta
 Clausula sin cabeza
+
+## Aprendizaje automático
+Guardar en tiempo de ejecución
+- asserta/1     -> guardar al inicio
+- assertz/1     e-> guardar al final
+- retract/1     -> borrar
 
 # Operadores
 Una conveniencia notacional.

@@ -6,7 +6,7 @@ linea(_,[],[]).
 linea(X, [Car|Cdr],[[X,Car]|R]) :- linea(X,Cdr,R).
 
 :- op(100, xfx,[por]).
-:- op(200, yfx,[es]).
+:- op(200, xfx,[es]).
 :- op(300, fx,[cartesiano_del]).
 :- op(400, fx,[el]).
 
